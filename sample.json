@@ -1,0 +1,17 @@
+[
+  {
+    "id": "Intro",
+    "printed": 1,
+    "expected": 1
+  },
+  {
+    "id": "Maps",
+    "printed": 9,
+    "expected": 8
+  },
+  {
+    "id": "Index",
+    "printed": 60,
+    "expected": 60
+  }
+]
