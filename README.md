@@ -1,6 +1,6 @@
 # Catch a page out of order
 
-**Book printing** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#2906) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#catch-a-page-out-of-order)
+**Book printing** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#2906)
 
 **Which page number needs correcting?** A printer wants to catch a page number that moved after an edit. Comparing a proof with the contents list saves checking the whole book by hand.
 
